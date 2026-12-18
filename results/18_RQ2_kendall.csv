@@ -1,0 +1,21 @@
+﻿ky_hieu,so_sanh,so_phuong_phap,tau,dau_bang_improve,dau_bang_khac
+AVG,improve vs repro,19,0.9064327485380117,LPI,MF
+DNC,improve vs repro,19,0.9064327485380117,MF,MF
+PTY,improve vs repro,19,0.894736842105263,ACT,ACT
+HSS,improve vs repro,19,0.9766081871345028,VERSE,VERSE
+AVG,improve vs repro_dc,13,-0.07692307692307691,LPI,Salton
+DNC,improve vs repro_dc,13,0.6410256410256409,MF,RA
+PTY,improve vs repro_dc,13,0.25641025641025633,ACT,LPI
+HSS,improve vs repro_dc,13,0.4102564102564102,LPI,Salton
+AVG,improve vs improve_dc,31,0.22629310344827588,SEAL,HSE-v2
+DNC,improve vs improve_dc,31,0.6616251013245118,SEAL,HSE-v2-lp3
+PTY,improve vs improve_dc,31,0.6609071274298057,DGCNN,HSE-v2
+HSS,improve vs improve_dc,31,0.6163793103448276,DGCNN,HSE-v2
+AVG,improve vs improve_mst,28,0.8514588859416445,HSE-v2,HSE-v2-LR
+DNC,improve vs improve_mst,28,0.8053361967560123,HSE-v2,HSE-v2
+PTY,improve vs improve_mst,28,0.33466164969321227,HSE-v2,HSE-v2-LR
+HSS,improve vs improve_mst,28,0.8196286472148541,HSE-v2,HSE-v2
+AVG,improve vs improve_mst_dc,28,0.2705570291777188,HSE-v2,HSE-v2
+DNC,improve vs improve_mst_dc,28,0.6684474105991794,HSE-v2,HSE-v2-lp3
+PTY,improve vs improve_mst_dc,28,0.23904403549515166,HSE-v2,HSE-v2-LR
+HSS,improve vs improve_mst_dc,28,0.6870026525198939,HSE-v2,HSE-v2

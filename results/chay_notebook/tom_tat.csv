@@ -1,0 +1,19 @@
+﻿notebook,trang_thai,giay,ghi_chu,ket_qua
+01_Du_lieu_va_Mang.ipynb,da xong (resume),0.0,bỏ qua vì đã chạy xong lần trước; dùng --force để chạy lại,results\chay_notebook\01_Du_lieu_va_Mang.executed.ipynb
+02_Chia_tap_va_Dieu_kien.ipynb,da xong (resume),0.0,bỏ qua vì đã chạy xong lần trước; dùng --force để chạy lại,results\chay_notebook\02_Chia_tap_va_Dieu_kien.executed.ipynb
+03_Truyen_thong_va_Duong_di.ipynb,da xong (resume),0.0,bỏ qua vì đã chạy xong lần trước; dùng --force để chạy lại,results\chay_notebook\03_Truyen_thong_va_Duong_di.executed.ipynb
+04_Nhung_nut.ipynb,da xong (resume),0.0,bỏ qua vì đã chạy xong lần trước; dùng --force để chạy lại,results\chay_notebook\04_Nhung_nut.executed.ipynb
+05_Khao_sat_SDNE.ipynb,da xong (resume),0.0,bỏ qua vì đã chạy xong lần trước; dùng --force để chạy lại,results\chay_notebook\05_Khao_sat_SDNE.executed.ipynb
+06_LINE_SDNE.ipynb,da xong (resume),0.0,bỏ qua vì đã chạy xong lần trước; dùng --force để chạy lại,results\chay_notebook\06_LINE_SDNE.executed.ipynb
+07_Struc2vec.ipynb,da xong (resume),0.0,bỏ qua vì đã chạy xong lần trước; dùng --force để chạy lại,results\chay_notebook\07_Struc2vec.executed.ipynb
+08_GNN.ipynb,OK,15997.8,,results\chay_notebook\08_GNN.executed.ipynb
+09_Nguyen_nhan_lech.ipynb,da xong (resume),0.0,bỏ qua vì đã chạy xong lần trước; dùng --force để chạy lại,results\chay_notebook\09_Nguyen_nhan_lech.executed.ipynb
+10_HSE_LP_v2.ipynb,OK,2757.5,,results\chay_notebook\10_HSE_LP_v2.executed.ipynb
+11_Danh_gia_tong_hop.ipynb,da xong (resume),0.0,bỏ qua vì đã chạy xong lần trước; dùng --force để chạy lại,results\chay_notebook\11_Danh_gia_tong_hop.executed.ipynb
+12_So_sanh_bai_bao.ipynb,da xong (resume),0.0,bỏ qua vì đã chạy xong lần trước; dùng --force để chạy lại,results\chay_notebook\12_So_sanh_bai_bao.executed.ipynb
+13_Giao_thuc_ICML.ipynb,da xong (resume),0.0,bỏ qua vì đã chạy xong lần trước; dùng --force để chạy lại,results\chay_notebook\13_Giao_thuc_ICML.executed.ipynb
+14_RQ1_Phuong_phap_re.ipynb,OK,2967.4,,results\chay_notebook\14_RQ1_Phuong_phap_re.executed.ipynb
+15_RQ1_RQ2_Nhung_nut.ipynb,OK,690.6,,results\chay_notebook\15_RQ1_RQ2_Nhung_nut.executed.ipynb
+16_RQ3_Ly_thuyet.ipynb,OK,10.6,,results\chay_notebook\16_RQ3_Ly_thuyet.executed.ipynb
+17_RQ4_GAE_tinh_chinh.ipynb,OK,4687.1,,results\chay_notebook\17_RQ4_GAE_tinh_chinh.executed.ipynb
+18_Tong_hop_RQ.ipynb,OK,12.3,,results\chay_notebook\18_Tong_hop_RQ.executed.ipynb

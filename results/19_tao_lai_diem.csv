@@ -1,0 +1,45 @@
+﻿ky_hieu,giao_thuc,seed,phuong_phap,ket_qua
+AVG,improve_dc,142,SEAL,"thiếu, không tạo lại được (phương pháp có huấn luyện ngẫu nhiên)"
+AVG,improve_dc,142,NCNC,"thiếu, không tạo lại được (phương pháp có huấn luyện ngẫu nhiên)"
+AVG,improve_mst,144,Katz_0.001,đã tạo lại
+AVG,improve_mst,144,ACT,đã tạo lại
+AVG,improve_mst,144,MF,"thiếu, không tạo lại được (phương pháp có huấn luyện ngẫu nhiên)"
+AVG,improve_mst,144,Null_tong_bac,đã tạo lại
+AVG,improve_mst,144,Null_min_bac,đã tạo lại
+AVG,improve_mst_dc,144,CN,đã tạo lại
+AVG,improve_mst_dc,144,Salton,đã tạo lại
+AVG,improve_mst_dc,144,Jaccard,đã tạo lại
+AVG,improve_mst_dc,144,AA,đã tạo lại
+AVG,improve_mst_dc,144,RA,đã tạo lại
+AVG,improve_mst_dc,144,PA,đã tạo lại
+AVG,improve_mst_dc,144,LPI,đã tạo lại
+AVG,improve_mst_dc,144,Katz_0.01,đã tạo lại
+AVG,improve_mst_dc,144,Katz_0.001,đã tạo lại
+AVG,improve_mst_dc,144,ACT,đã tạo lại
+AVG,improve_mst_dc,144,MF,"thiếu, không tạo lại được (phương pháp có huấn luyện ngẫu nhiên)"
+AVG,improve_mst_dc,144,Null_tong_bac,đã tạo lại
+AVG,improve_mst_dc,144,Null_min_bac,đã tạo lại
+AVG,repro,145,Null_tong_bac,đã tạo lại
+AVG,repro,145,Null_min_bac,đã tạo lại
+AVG,repro_dc,145,CN,đã tạo lại
+AVG,repro_dc,145,Salton,đã tạo lại
+AVG,repro_dc,145,Jaccard,đã tạo lại
+AVG,repro_dc,145,AA,đã tạo lại
+AVG,repro_dc,145,RA,đã tạo lại
+AVG,repro_dc,145,PA,đã tạo lại
+AVG,repro_dc,145,LPI,đã tạo lại
+AVG,repro_dc,145,Katz_0.01,đã tạo lại
+AVG,repro_dc,145,Katz_0.001,đã tạo lại
+AVG,repro_dc,145,ACT,đã tạo lại
+AVG,repro_dc,145,MF,"thiếu, không tạo lại được (phương pháp có huấn luyện ngẫu nhiên)"
+AVG,repro_dc,145,Null_tong_bac,đã tạo lại
+AVG,repro_dc,145,Null_min_bac,đã tạo lại
+AVG,improve,145,Null_tong_bac,đã tạo lại
+AVG,improve,145,Null_min_bac,đã tạo lại
+AVG,improve_dc,145,CN,đã tạo lại
+AVG,improve_dc,145,Salton,đã tạo lại
+AVG,improve_dc,145,Jaccard,đã tạo lại
+AVG,improve_dc,145,AA,đã tạo lại
+AVG,improve_dc,145,RA,đã tạo lại
+AVG,improve_dc,145,PA,đã tạo lại
+AVG,improve_dc,145,LPI,đã tạo lại

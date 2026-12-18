@@ -1,0 +1,7 @@
+{
+ "alpha": 1.0,
+ "beta": 10.0,
+ "center": true,
+ "auc_xac_thuc_tb": 0.8462602407274489,
+ "ghi_chu": "chọn theo AUC xác thực trung bình trên mọi mạng, seed đầu tiên trong C.SEEDS, improve; không dùng tập kiểm tra"
+}

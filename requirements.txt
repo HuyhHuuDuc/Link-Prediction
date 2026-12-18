@@ -1,0 +1,14 @@
+# Python 3.10+ ; chạy bằng Jupyter (notebook hoặc JupyterLab)
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+openpyxl
+jupyter
+numba          # nhúng nút (DeepWalk, Node2vec, VERSE, struc2vec): chạy rất chậm nếu thiếu
+gensim==4.3.3  # skip-gram cho DeepWalk, Node2vec, struc2vec
+torch          # LINE, SDNE, DGCNN, SEAL, NCNC (bản có CUDA nếu có GPU)
+nbformat       # chạy notebook/run.ipynb bằng nbclient (không bắt buộc: thiếu thì chạy chế độ script)
+nbclient
+ipykernel

@@ -1,0 +1,57 @@
+Traceback (most recent call last):
+  File "C:\Users\USER\Desktop\Bainhom_SNA_chay\Thuc_nghiem_SNA\src\run_notebooks.py", line 189, in run
+    (_run_nbclient if mode == "nbclient" else _run_script)(path, out_file)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\USER\Desktop\Bainhom_SNA_chay\Thuc_nghiem_SNA\src\run_notebooks.py", line 147, in _run_nbclient
+    client.execute()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\anaconda3\Lib\site-packages\jupyter_core\utils\__init__.py", line 171, in wrapped
+    return _runner_map[name].run(inner)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\USER\anaconda3\Lib\site-packages\jupyter_core\utils\__init__.py", line 128, in run
+    return fut.result(None)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\USER\anaconda3\Lib\concurrent\futures\_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\USER\anaconda3\Lib\concurrent\futures\_base.py", line 396, in __get_result
+    raise self._exception
+  File "C:\Users\USER\anaconda3\Lib\site-packages\nbclient\client.py", line 709, in async_execute
+    await self.async_execute_cell(
+        cell, index, execution_count=self.code_cells_executed + 1
+    )
+  File "C:\Users\USER\anaconda3\Lib\site-packages\nbclient\client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "C:\Users\USER\anaconda3\Lib\site-packages\nbclient\client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+t0 = time.time()
+raw = runner.run(METHODS, C.NETWORKS, "08_gnn.csv", protocols=GNN_PROTOCOLS)
+print(f"Tổng thời gian ô này: {time.time() - t0:.0f} giây")
+------------------
+
+
+[31m---------------------------------------------------------------------------[39m
+[31mFileNotFoundError[39m                         Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[4][39m[32m, line 2[39m
+[32m      1[39m t0 = time.time()
+[32m----> [39m[32m2[39m raw = runner.run(METHODS, C.NETWORKS, [33m"08_gnn.csv"[39m, protocols=GNN_PROTOCOLS)
+[32m      3[39m print(f"Tổng thời gian ô này: {time.time() - t0:.0f} giây")
+
+[36mFile [39m[32m~\Desktop\Bainhom_SNA_chay\Thuc_nghiem_SNA\src\runner.py:97[39m, in [36mrun[39m[34m(methods, networks, out_csv, seeds, protocols, skip, save_scores, rank_queries)[39m
+[32m     95[39m [38;5;28;01mif[39;00m [38;5;129;01mnot[39;00m todo:
+[32m     96[39m     [38;5;28;01mcontinue[39;00m
+[32m---> [39m[32m97[39m z = {k: v [38;5;28;01mfor[39;00m k, v [38;5;129;01min[39;00m [30;43mnp[39;49m[30;43m.[39;49m[30;43mload[39;49m[30;43m([39;49m[30;43msplit_path[39;49m[30;43m([39;49m[30;43mnet[39;49m[30;43m.[39;49m[30;43mname[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mprotocol[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mseed[39;49m[30;43m)[39;49m[30;43m)[39;49m.items()}
+[32m     98[39m A = train_graph(z[[33m"[39m[33mtrain[39m[33m"[39m], full.shape[[32m0[39m])
+[32m     99[39m ctx = Context(net, seed, protocol, z, A, full)
+
+[36mFile [39m[32m~\anaconda3\Lib\site-packages\numpy\lib\_npyio_impl.py:454[39m, in [36mload[39m[34m(file, mmap_mode, allow_pickle, fix_imports, encoding, max_header_size)[39m
+[32m    452[39m     own_fid = [38;5;28;01mFalse[39;00m
+[32m    453[39m [38;5;28;01melse[39;00m:
+[32m--> [39m[32m454[39m     fid = stack.enter_context([30;43mopen[39;49m[30;43m([39;49m[30;43mos[39;49m[30;43m.[39;49m[30;43mfspath[39;49m[30;43m([39;49m[30;43mfile[39;49m[30;43m)[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43m"[39;49m[30;43mrb[39;49m[30;43m"[39;49m[30;43m)[39;49m)
+[32m    455[39m     own_fid = [38;5;28;01mTrue[39;00m
+[32m    457[39m [38;5;66;03m# Code to distinguish from NumPy binary files and pickles.[39;00m
+
+[31mFileNotFoundError[39m: [Errno 2] No such file or directory: 'C:\\Users\\USER\\Desktop\\Bainhom_SNA_chay\\Thuc_nghiem_SNA\\data\\splits\\advogato_improve_dc_seed142.npz'
+
